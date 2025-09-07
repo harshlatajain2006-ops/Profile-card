@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile card</title>
+    <style>
+
+    </style>
+</head>
+<body>
+    <div class="cont">
+        <div class="box">
+            <h2>Bhoomi Gupta</h2>
+            <img src="" alt="profile photo">
+            <button>View portfolio</button>
+            <button>Major project</button>
+            <div class="logo">
+                <img src="" alt="linkedin">
+                <img src="" alt="X img">
+                <img src="" alt="github img">
+            </div>
+        </div>
+    </div>
+</body>
+</html>
